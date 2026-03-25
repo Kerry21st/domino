@@ -121,6 +121,3 @@ git clone https://github.com/ВАШ_ЛОГИН/domino.git
 
 Автор
 Учебный проект по разработке игр на Unity.
-
-git branch -M main
-git push -u origin main
